@@ -1,0 +1,19 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Node
+server/node_modules/
+server/.env
+server/npm-debug.log
+
+# Client
+client/node_modules/
+client/.env
+build/
+dist/
+
+# Logs
+*.logs
+
+# OS
+.DS_Store
+Thumbs.db
